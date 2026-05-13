@@ -1,0 +1,24 @@
+# Compiled binaries
+kmeans_seq
+kmeans_omp
+kmeans_cuda
+
+
+# Build artifacts
+*.o
+*.obj
+*.d
+*.ptx
+*.cubin
+tmpxft_*
+
+# Results
+results/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
