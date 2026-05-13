@@ -363,4 +363,4 @@ The algorithm stops as soon as no point changes its cluster assignment, rather t
 
 ---
 
-**Saksham Bhatnagar** — MSc Computer Science, Western University
+
